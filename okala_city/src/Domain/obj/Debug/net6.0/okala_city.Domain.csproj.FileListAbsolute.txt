@@ -1,0 +1,12 @@
+/home/ubuntu/okala_city/src/Domain/bin/Debug/net6.0/okala_city.Domain.deps.json
+/home/ubuntu/okala_city/src/Domain/bin/Debug/net6.0/okala_city.Domain.dll
+/home/ubuntu/okala_city/src/Domain/bin/Debug/net6.0/ref/okala_city.Domain.dll
+/home/ubuntu/okala_city/src/Domain/bin/Debug/net6.0/okala_city.Domain.pdb
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.csproj.AssemblyReference.cache
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.AssemblyInfoInputs.cache
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.AssemblyInfo.cs
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.csproj.CoreCompileInputs.cache
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.dll
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/ref/okala_city.Domain.dll
+/home/ubuntu/okala_city/src/Domain/obj/Debug/net6.0/okala_city.Domain.pdb

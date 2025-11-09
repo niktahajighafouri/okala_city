@@ -1,0 +1,6 @@
+/home/ubuntu/okala_city/tests/Tests/bin/Debug/net6.0/CoverletSourceRootsMapping
+/home/ubuntu/okala_city/tests/Tests/obj/Debug/net6.0/okala_city.Tests.csproj.AssemblyReference.cache
+/home/ubuntu/okala_city/tests/Tests/obj/Debug/net6.0/okala_city.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/okala_city/tests/Tests/obj/Debug/net6.0/okala_city.Tests.AssemblyInfoInputs.cache
+/home/ubuntu/okala_city/tests/Tests/obj/Debug/net6.0/okala_city.Tests.AssemblyInfo.cs
+/home/ubuntu/okala_city/tests/Tests/obj/Debug/net6.0/okala_city.Tests.csproj.CoreCompileInputs.cache

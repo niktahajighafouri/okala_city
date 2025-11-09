@@ -1,0 +1,15 @@
+/home/ubuntu/okala_city/src/Application/bin/Debug/net6.0/okala_city.Application.deps.json
+/home/ubuntu/okala_city/src/Application/bin/Debug/net6.0/okala_city.Application.dll
+/home/ubuntu/okala_city/src/Application/bin/Debug/net6.0/ref/okala_city.Application.dll
+/home/ubuntu/okala_city/src/Application/bin/Debug/net6.0/okala_city.Application.pdb
+/home/ubuntu/okala_city/src/Application/bin/Debug/net6.0/okala_city.Domain.dll
+/home/ubuntu/okala_city/src/Application/bin/Debug/net6.0/okala_city.Domain.pdb
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.csproj.AssemblyReference.cache
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.AssemblyInfoInputs.cache
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.AssemblyInfo.cs
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.csproj.CoreCompileInputs.cache
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.csproj.CopyComplete
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.dll
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/ref/okala_city.Application.dll
+/home/ubuntu/okala_city/src/Application/obj/Debug/net6.0/okala_city.Application.pdb

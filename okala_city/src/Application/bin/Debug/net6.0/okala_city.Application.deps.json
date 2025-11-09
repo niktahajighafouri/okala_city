@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "okala_city.Application/1.0.0": {
+        "dependencies": {
+          "okala_city.Domain": "1.0.0"
+        },
+        "runtime": {
+          "okala_city.Application.dll": {}
+        }
+      },
+      "okala_city.Domain/1.0.0": {
+        "runtime": {
+          "okala_city.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "okala_city.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "okala_city.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
